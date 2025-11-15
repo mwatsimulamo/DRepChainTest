@@ -1,0 +1,76 @@
+{
+  "@context": {
+    "@language": "en-us",
+    "CIP100": "https://github.com/cardano-foundation/CIPs/blob/master/CIP-0100/README.md#",
+    "CIP119": "https://github.com/cardano-foundation/CIPs/blob/master/CIP-0119/README.md#",
+    "hashAlgorithm": "CIP100:hashAlgorithm",
+    "body": {
+      "@id": "CIP119:body",
+      "@context": {
+        "references": {
+          "@id": "CIP119:references",
+          "@container": "@set",
+          "@context": {
+            "GovernanceMetadata": "CIP100:GovernanceMetadataReference",
+            "Identity": "CIP119:IdentityReference",
+            "Link": "CIP119:LinkReference",
+            "Other": "CIP100:OtherReference",
+            "label": "CIP100:reference-label",
+            "uri": "CIP100:reference-uri",
+            "referenceHash": {
+              "@id": "CIP119:referenceHash",
+              "@context": {
+                "hashDigest": "CIP119:hashDigest",
+                "hashAlgorithm": "CIP100:hashAlgorithm"
+              }
+            }
+          }
+        },
+        "paymentAddress": "CIP119:paymentAddress",
+        "givenName": "CIP119:givenName",
+        "image": {
+          "@id": "CIP119:image",
+          "@context": {
+            "ImageObject": "https://schema.org/ImageObject",
+            "contentUrl": "CIP119:contentUrl",
+            "sha256": "CIP119:sha256"
+          }
+        },
+        "objectives": "CIP119:objectives",
+        "motivations": "CIP119:motivations",
+        "qualifications": "CIP119:qualifications",
+        "doNotList": "CIP119:doNotList"
+      }
+    },
+    "authors": {
+      "@id": "CIP100:authors",
+      "@container": "@set",
+      "@context": {
+        "name": "http://xmlns.com/foaf/0.1/name",
+        "witness": {
+          "@id": "CIP100:witness",
+          "@context": {
+            "witnessAlgorithm": "CIP100:witnessAlgorithm",
+            "publicKey": "CIP100:publicKey",
+            "signature": "CIP100:signature"
+          }
+        }
+      }
+    }
+  },
+  "authors": [],
+  "hashAlgorithm": "blake2b-256",
+  "body": {
+    "doNotList": true,
+    "givenName": "Mwatsimulamo DRepChain Test",
+    "image": {
+      "@type": "ImageObject",
+      "contentUrl": "",
+      "sha256": "c9108fc26adfc48dc47632206235fb27d6255a5520e5f1fa0fceaa41c9a0aa28"
+    },
+    "motivations": "I want to be a DRep to actively contribute to Cardano’s growth and ensure that community voices truly shape its future. My experience in community building, education, and supporting local blockchain adoption has prepared me to represent diverse perspectives. Professionally, I’ve worked on Web3 initiatives that strengthened my understanding of governance, transparency, and responsible decision-making. I’m motivated to bring these skills forward and serve the ecosystem with dedication.",
+    "objectives": "As a DRep, I aim to represent the community with integrity, transparency, and accountability. I want to promote meaningful participation, support proposals that strengthen the Cardano ecosystem, and ensure that every decision reflects real community needs and long-term sustainability. My goal is to help build a more inclusive, efficient, and resilient governance system for all.",
+    "paymentAddress": "addr_test1qpdm0ghhr7m8kux3k0hp8hpxsfd20nrsgw5d7xzw4sxqeg34yyh64ce8dnxka5yra0p893fuq4une9cc84u724n4lxksvw8w6g",
+    "qualifications": "- Experience in blockchain and Web3 projects, including community engagement and education.\n- Strong understanding of Cardano’s governance, staking, and on-chain mechanisms.\n- Proven track record of organizing and supporting local and online communities.\n- Skills in communication, transparency, and collaborative decision-making.\n- Ability to analyze proposals and contribute to sustainable, long-term ecosystem growth."
+  }
+}
